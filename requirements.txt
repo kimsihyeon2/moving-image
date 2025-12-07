@@ -1,0 +1,51 @@
+# RTX 3060 12GB Optimized AI Portrait Animation Pipeline
+# Core dependencies
+
+# PyTorch with CUDA 11.8 support
+torch>=2.2.0
+torchvision>=0.17.0
+torchaudio>=2.2.0
+
+# Image processing
+opencv-python>=4.8.0
+Pillow>=10.0.0
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.9
+
+# Video processing
+moviepy>=1.0.3
+ffmpeg-python>=0.2.0
+
+# Audio processing
+librosa>=0.10.0
+soundfile>=0.12.0
+pydub>=0.25.1
+
+# Text-to-Speech (Free, no API key needed)
+edge-tts>=6.1.0
+
+# Deep learning utilities
+transformers>=4.36.0
+diffusers>=0.25.0
+accelerate>=0.25.0
+safetensors>=0.4.0
+
+# Face detection & processing
+insightface>=0.7.3
+onnxruntime-gpu>=1.16.0
+mediapipe>=0.10.0
+
+# Utilities
+numpy>=1.24.0
+scipy>=1.11.0
+tqdm>=4.66.0
+pyyaml>=6.0
+omegaconf>=2.3.0
+einops>=0.7.0
+huggingface_hub>=0.20.0
+
+# For VRAM optimization on RTX 3060
+xformers>=0.0.23
+
+# Optional: For video upscaling
+# realesrgan (install separately if needed)
